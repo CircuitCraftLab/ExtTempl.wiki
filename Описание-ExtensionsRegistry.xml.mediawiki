@@ -1,7 +1,6 @@
 Для каждого расширения необходимо зарегистрировать его в системе. Делается это путем добавления строк с тегами XML в файл ExtensionsRegistry.xml.
 Выглядит это так:
-
-`<Item HRID="TempExt" Guid="3e344bcc-e558-4cf3-af84-45f499475b97">
+<Item HRID="TempExt" Guid="3e344bcc-e558-4cf3-af84-45f499475b97">
     <Path>D:\TempExt\Build</Path>
     <Status>0</Status>
     <VaultGuid></VaultGuid>
@@ -27,5 +26,5 @@
       <MaxDXP BuildNumber="0.0.0.0"/>
       <MaxEDP BuildNumber="0.0.0.0"/>
     </PlatformVersions>
-  </Item>`
+  </Item>
 
